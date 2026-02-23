@@ -17,3 +17,9 @@ export interface ItemModel {
     unitPrice: number;
     qtyOnHand: number;
 }
+
+export interface OrderModel {
+    orderId: string;
+    orderDate: object;
+    customerId: string;
+}

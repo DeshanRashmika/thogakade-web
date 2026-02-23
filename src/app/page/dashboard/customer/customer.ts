@@ -37,9 +37,9 @@ export class Customer implements OnInit {
     console.log(this.customerObj);
     this.http.post('http://localhost:8080/customers/add', this.customerObj).subscribe(data => {
       console.log(data);
-      if (data === true) {
+      if (data === 1) {
         Swal.fire({
-          title: "customer added successfully",
+          title: `${this.customerObj.name} added successfully`,
           icon: "success",
           draggable: true
         });
