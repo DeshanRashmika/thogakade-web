@@ -81,23 +81,109 @@
         </select>
       </div>
       
-      <!-- Chart Placeholder -->
-      <div class="h-64 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl flex items-center justify-center border border-blue-100">
-        <div class="text-center">
-          <svg class="w-16 h-16 mx-auto mb-3 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
-          </svg>
-          <p class="text-slate-600 font-medium">Sales Chart</p>
-          <p class="text-sm text-slate-500">Visualization placeholder</p>
-        </div>
+      <div class="h-64 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl border border-blue-100 p-6">
+        <svg viewBox="0 0 1000 280" class="w-full h-full" preserveAspectRatio="none">
+          <line x1="60" y1="20" x2="60" y2="240" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="60" y1="240" x2="980" y2="240" stroke="#cbd5e1" stroke-width="2"/>
+
+          <line x1="55" y1="60" x2="980" y2="60" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4"/>
+          <line x1="55" y1="100" x2="980" y2="100" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4"/>
+          <line x1="55" y1="140" x2="980" y2="140" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4"/>
+          <line x1="55" y1="180" x2="980" y2="180" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4"/>
+          
+          <text x="40" y="245" font-size="12" fill="#94a3b8" text-anchor="end">0</text>
+          <text x="40" y="185" font-size="12" fill="#94a3b8" text-anchor="end">$5K</text>
+          <text x="40" y="145" font-size="12" fill="#94a3b8" text-anchor="end">$10K</text>
+          <text x="40" y="105" font-size="12" fill="#94a3b8" text-anchor="end">$15K</text>
+          <text x="40" y="65" font-size="12" fill="#94a3b8" text-anchor="end">$20K</text>
+          
+          <g class="group cursor-pointer">
+            <rect x="80" y="100" width="45" height="140" fill="url(#gradient1)" rx="4" class="transition-all hover:opacity-80" opacity="0.9"/>
+            <text x="107.5" y="260" font-size="12" fill="#64748b" text-anchor="middle">Jan</text>
+            <text x="107.5" y="80" font-size="11" fill="#3b82f6" font-weight="bold" class="opacity-0 group-hover:opacity-100 transition-opacity">$14.2K</text>
+          </g>
+          
+          <g class="group cursor-pointer">
+            <rect x="135" y="120" width="45" height="120" fill="url(#gradient2)" rx="4" class="transition-all hover:opacity-80" opacity="0.9"/>
+            <text x="162.5" y="260" font-size="12" fill="#64748b" text-anchor="middle">Feb</text>
+            <text x="162.5" y="100" font-size="11" fill="#6366f1" font-weight="bold" class="opacity-0 group-hover:opacity-100 transition-opacity">$12.0K</text>
+          </g>
+          
+          <g class="group cursor-pointer">
+            <rect x="190" y="60" width="45" height="180" fill="url(#gradient3)" rx="4" class="transition-all hover:opacity-80" opacity="0.9"/>
+            <text x="217.5" y="260" font-size="12" fill="#64748b" text-anchor="middle">Mar</text>
+            <text x="217.5" y="40" font-size="11" fill="#8b5cf6" font-weight="bold" class="opacity-0 group-hover:opacity-100 transition-opacity">$18.0K</text>
+          </g>
+          
+          <g class="group cursor-pointer">
+            <rect x="245" y="80" width="45" height="160" fill="url(#gradient4)" rx="4" class="transition-all hover:opacity-80" opacity="0.9"/>
+            <text x="272.5" y="260" font-size="12" fill="#64748b" text-anchor="middle">Apr</text>
+            <text x="272.5" y="60" font-size="11" fill="#a855f7" font-weight="bold" class="opacity-0 group-hover:opacity-100 transition-opacity">$16.0K</text>
+          </g>
+          
+          <g class="group cursor-pointer">
+            <rect x="300" y="40" width="45" height="200" fill="url(#gradient5)" rx="4" class="transition-all hover:opacity-80" opacity="0.9"/>
+            <text x="327.5" y="260" font-size="12" fill="#64748b" text-anchor="middle">May</text>
+            <text x="327.5" y="20" font-size="11" fill="#d946ef" font-weight="bold" class="opacity-0 group-hover:opacity-100 transition-opacity">$20.0K</text>
+          </g>
+          
+          <g class="group cursor-pointer">
+            <rect x="355" y="70" width="45" height="170" fill="url(#gradient1)" rx="4" class="transition-all hover:opacity-80" opacity="0.9"/>
+            <text x="382.5" y="260" font-size="12" fill="#64748b" text-anchor="middle">Jun</text>
+            <text x="382.5" y="50" font-size="11" fill="#3b82f6" font-weight="bold" class="opacity-0 group-hover:opacity-100 transition-opacity">$17.0K</text>
+          </g>
+          
+          <g class="group cursor-pointer">
+            <rect x="410" y="130" width="45" height="110" fill="url(#gradient2)" rx="4" class="transition-all hover:opacity-80" opacity="0.9"/>
+            <text x="437.5" y="260" font-size="12" fill="#64748b" text-anchor="middle">Jul</text>
+            <text x="437.5" y="110" font-size="11" fill="#6366f1" font-weight="bold" class="opacity-0 group-hover:opacity-100 transition-opacity">$11.0K</text>
+          </g>
+          
+          <polyline points="107.5,100 162.5,120 217.5,60 272.5,80 327.5,40 382.5,70 437.5,130" 
+                    fill="none" stroke="url(#lineGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+          
+          <circle cx="107.5" cy="100" r="5" fill="#3b82f6"/>
+          <circle cx="162.5" cy="120" r="5" fill="#6366f1"/>
+          <circle cx="217.5" cy="60" r="5" fill="#8b5cf6"/>
+          <circle cx="272.5" cy="80" r="5" fill="#a855f7"/>
+          <circle cx="327.5" cy="40" r="5" fill="#d946ef"/>
+          <circle cx="382.5" cy="70" r="5" fill="#3b82f6"/>
+          <circle cx="437.5" cy="130" r="5" fill="#6366f1"/>
+          
+          <defs>
+            <linearGradient id="gradient1" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#93c5fd;stop-opacity:0.8" />
+            </linearGradient>
+            <linearGradient id="gradient2" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#c7d2fe;stop-opacity:0.8" />
+            </linearGradient>
+            <linearGradient id="gradient3" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#ddd6fe;stop-opacity:0.8" />
+            </linearGradient>
+            <linearGradient id="gradient4" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#e9d5ff;stop-opacity:0.8" />
+            </linearGradient>
+            <linearGradient id="gradient5" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color:#d946ef;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#f0abfc;stop-opacity:0.8" />
+            </linearGradient>
+            <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+              <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#d946ef;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+        </svg>
       </div>
     </div>
 
-    <!-- Top Products -->
     <div class="bg-white rounded-2xl shadow-lg p-6 border border-slate-200">
       <h2 class="text-xl font-bold text-slate-800 mb-6">Top Products</h2>
       <div class="space-y-4">
-        <!-- Product 1 -->
         <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors">
           <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg flex items-center justify-center">
             <span class="text-white font-bold">1</span>
@@ -109,7 +195,6 @@
           <span class="text-sm font-bold text-green-600">$21,945</span>
         </div>
 
-        <!-- Product 2 -->
         <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors">
           <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-lg flex items-center justify-center">
             <span class="text-white font-bold">2</span>
@@ -121,7 +206,6 @@
           <span class="text-sm font-bold text-green-600">$15,360</span>
         </div>
 
-        <!-- Product 3 -->
         <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors">
           <div class="w-12 h-12 bg-gradient-to-br from-pink-400 to-pink-600 rounded-lg flex items-center justify-center">
             <span class="text-white font-bold">3</span>
@@ -133,7 +217,6 @@
           <span class="text-sm font-bold text-green-600">$12,285</span>
         </div>
 
-        <!-- Product 4 -->
         <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors">
           <div class="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-lg flex items-center justify-center">
             <span class="text-white font-bold">4</span>
@@ -148,16 +231,13 @@
     </div>
   </div>
 
-  <!-- Recent Orders and Activity -->
   <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-    <!-- Recent Orders -->
     <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
       <div class="p-6 border-b border-slate-200">
         <h2 class="text-xl font-bold text-slate-800">Recent Orders</h2>
       </div>
       
       <div class="divide-y divide-slate-200">
-        <!-- Order 1 -->
         <div class="p-4 hover:bg-slate-50 transition-colors">
           <div class="flex items-center justify-between mb-2">
             <div class="flex items-center gap-3">
@@ -176,8 +256,6 @@
             <span class="font-bold text-slate-900">$1,799.98</span>
           </div>
         </div>
-
-        <!-- Order 2 -->
         <div class="p-4 hover:bg-slate-50 transition-colors">
           <div class="flex items-center justify-between mb-2">
             <div class="flex items-center gap-3">
@@ -197,7 +275,6 @@
           </div>
         </div>
 
-        <!-- Order 3 -->
         <div class="p-4 hover:bg-slate-50 transition-colors">
           <div class="flex items-center justify-between mb-2">
             <div class="flex items-center gap-3">
@@ -228,14 +305,12 @@
       </div>
     </div>
 
-    <!-- Recent Activity -->
     <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
       <div class="p-6 border-b border-slate-200">
         <h2 class="text-xl font-bold text-slate-800">Recent Activity</h2>
       </div>
       
       <div class="p-6 space-y-4">
-        <!-- Activity 1 -->
         <div class="flex gap-4">
           <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -249,7 +324,6 @@
           </div>
         </div>
 
-        <!-- Activity 2 -->
         <div class="flex gap-4">
           <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -263,7 +337,6 @@
           </div>
         </div>
 
-        <!-- Activity 3 -->
         <div class="flex gap-4">
           <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -277,7 +350,6 @@
           </div>
         </div>
 
-        <!-- Activity 4 -->
         <div class="flex gap-4">
           <div class="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center flex-shrink-0">
             <svg class="w-5 h-5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
