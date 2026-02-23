@@ -1,0 +1,158 @@
+/* Animation keyframes */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* Utility classes */
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.5s ease-out;
+}
+
+/* Custom scrollbar for table */
+.overflow-x-auto::-webkit-scrollbar {
+  height: 8px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Input focus effects */
+input:focus, select:focus {
+  outline: none;
+}
+
+/* Button hover effects */
+button {
+  transition: all 0.3s ease;
+}
+
+/* Table row hover effect */
+tbody tr {
+  transition: all 0.2s ease;
+}
+
+/* Card hover effect */
+.bg-white {
+  transition: all 0.3s ease;
+}
+
+/* Status badge animation */
+.inline-flex .w-1\.5 {
+  animation: pulse-subtle 2s ease-in-out infinite;
+}
+
+/* Form group spacing */
+.form-group {
+  position: relative;
+}
+
+/* Gradient text effect for headers */
+.text-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Shadow effects */
+.shadow-glow {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Responsive table wrapper */
+@media (max-width: 768px) {
+  table {
+    font-size: 0.875rem;
+  }
+  
+  .px-6 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Loading state skeleton */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s ease-in-out infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Icon container animation */
+.p-3.bg-white\/20 {
+  transition: transform 0.3s ease;
+}
+
+.p-3.bg-white\/20:hover {
+  transform: rotate(90deg);
+}
+
+/* Button group styling */
+.flex.gap-2 button:hover {
+  transform: translateY(-2px);
+}
+
+/* Stats card animation */
+.grid.grid-cols-2 > div {
+  animation: slide-up 0.6s ease-out;
+  animation-fill-mode: both;
+}
+
+.grid.grid-cols-2 > div:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.grid.grid-cols-2 > div:nth-child(2) {
+  animation-delay: 0.2s;
+}
